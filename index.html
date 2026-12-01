@@ -41,7 +41,39 @@
   /* Garis pemisah putus-putus warna pastel */
   hr {
     border-top: 2px dashed #ffb3c6 !important;
-  }</style></head><body class="home-template"><header class="top js-header"><a class="logo" href="./">Website Cute by Dea.literature</a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"></ul></nav></header><main><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper"><h1>Discover My Blogging Journey: Adventures, Travels, and Hobbies!</h1><p>Join me as I share captivating stories, travel experiences, and dive into the joys of my favorite hobbies.</p><p><a href="#" class="btn">Read more</a></p></div></header></div><div class="wrapper feed"><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><a href="./authors/dealiterature/" class="feed__author">Dea.literature</a> <time datetime="2026-12-01T20:56" class="feed__date">December 1, 2026</time></div><h2 class="feed__title"><a href="./hello-world/">Hello World!</a></h2></header><p>Assalamu alaikum Matur nuwun Peace be upon you&nbsp; salam from Dea.literature</p><a href="./hello-world/" class="readmore feed__readmore">Continue reading...</a></div></article></div></main><footer class="footer"><div class="wrapper"><div class="footer__copyright">Powered by Publii</div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="./assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><script defer="defer" src="./assets/js/scripts.min.js?v&#x3D;548663b90e1600fd2c2dd54433d04b71"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'sidebar',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
+  }</style></head><body class="home-template"><style>.cute-fall {
+    position: fixed;
+    top: -10%;
+    z-index: 9999;
+    user-select: none;
+    pointer-events: none;
+    animation: fallDown linear forwards;
+  }
+
+  @keyframes fallDown {
+    0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(110vh) rotate(360deg);
+      opacity: 0.7;
+    }
+  }</style><script>const icons = ['🌸', '💖', '✨', '🌷', '💕', '🎀', '💫'];
+
+  setInterval(() => {
+    const el = document.createElement('div');
+    el.className = 'cute-fall';
+    el.innerText = icons[Math.floor(Math.random() * icons.length)];
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.fontSize = (Math.random() * 14 + 14) + 'px';
+    el.style.animationDuration = (Math.random() * 4 + 4) + 's';
+    document.body.appendChild(el);
+
+    setTimeout(() => {
+      el.remove();
+    }, 8000);
+  }, 600);</script><header class="top js-header"><a class="logo" href="./">Website Cute by Dea.literature</a><nav class="navbar js-navbar" aria-label="Main"><button class="navbar__toggle js-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"></ul></nav></header><main><div class="hero hero--noimage"><header class="hero__content"><div class="wrapper"><h1>Discover My Blogging Journey: Adventures, Travels, and Hobbies!</h1><p>Join me as I share captivating stories, travel experiences, and dive into the joys of my favorite hobbies.</p><p><a href="#" class="btn">Read more</a></p></div></header></div><div class="wrapper feed"><article class="feed__item feed__item--centered"><div class="feed__content"><header><div class="feed__meta"><a href="./authors/dealiterature/" class="feed__author">Dea.literature</a> <time datetime="2026-12-01T20:56" class="feed__date">December 1, 2026</time></div><h2 class="feed__title"><a href="./hello-world/">Hello World!</a></h2></header><p>Assalamu alaikum Matur nuwun Peace be upon you&nbsp; salam from Dea.literature</p><a href="./hello-world/" class="readmore feed__readmore">Continue reading...</a></div></article></div></main><footer class="footer"><div class="wrapper"><div class="footer__copyright">Powered by Publii</div><button id="backToTop" class="footer__bttop" aria-label="Back to top" title="Back to top"><svg width="20" height="20"><use xlink:href="./assets/svg/svg-map.svg#toparrow"/></svg></button></div></footer><script defer="defer" src="./assets/js/scripts.min.js?v&#x3D;548663b90e1600fd2c2dd54433d04b71"></script><script>window.publiiThemeMenuConfig={mobileMenuMode:'sidebar',animationSpeed:300,submenuWidth: 'auto',doubleClickTime:500,mobileMenuExpandableSubmenus:true,relatedContainerForOverlayMenuSelector:'.top'};</script><script>var images = document.querySelectorAll('img[loading]');
         for (var i = 0; i < images.length; i++) {
             if (images[i].complete) {
                 images[i].classList.add('is-loaded');
