@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Website Cute by Dea.literature</title>
-    <link href="https://github.io/feed.xml" rel="self" />
-    <link href="https://github.io" />
+    <link href="https://pagesofdea.github.io/website-cute/feed.xml" rel="self" />
+    <link href="https://pagesofdea.github.io/website-cute" />
     <updated>2026-12-01T20:56:49+07:00</updated>
     <author>
         <name>Dea.literature</name>
     </author>
-    <id>https://github.io</id>
+    <id>https://pagesofdea.github.io/website-cute</id>
 
     <entry>
         <title>Hello World!</title>
         <author>
             <name>Dea.literature</name>
         </author>
-        <link href="https://github.io/hello-world/"/>
-        <id>https://github.io/hello-world/</id>
+        <link href="https://pagesofdea.github.io/website-cute/hello-world/"/>
+        <id>https://pagesofdea.github.io/website-cute/hello-world/</id>
 
         <updated>2026-12-01T20:56:49+07:00</updated>
             <summary type="html">
