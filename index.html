@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My Cute Space ✨</title>
+    <!-- Mengambil font bulat lucu dari Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body {
+            background-color: #ffeef2; /* Warna pink pastel lembut */
+            background-image: radial-gradient(#ffc2d1 2px, transparent 2px);
+            background-size: 25px 25px; /* Motif polkadot lucu */
+            font-family: 'Fredoka', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #5e548e;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 12px 24px rgba(255, 143, 171, 0.25);
+            text-align: center;
+            max-width: 380px;
+            border: 4px solid #ffb3c6;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px); /* Efek melayang saat disentuh kursor */
+        }
+
+        .icon {
+            font-size: 65px;
+            margin-bottom: 10px;
+            display: inline-block;
+            animation: bounce 2s infinite; /* Animasi memantul pelan */
+        }
+
+        h1 {
+            color: #fb6f92;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #7b6d8d;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #ff8fab;
+            color: white;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 16px;
+            display: inline-block;
+            box-shadow: 0 5px 0 #fb6f92;
+            transition: all 0.2s;
+        }
+
+        .btn:active {
+            transform: translateY(4px);
+            box-shadow: 0 1px 0 #fb6f92;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="icon">🧸🌸✨</div>
+        <h1>Hai, Selamat Datang!</h1>
+        <p>Ini adalah website cute pertamaku yang dibuat dengan penuh semangat. Semoga harimu menyenangkan ya!</p>
+        <a href="#" class="btn" onclick="alert('Yeay! Kamu menekan tombol ajaib 💖')">Klik Aku! 💌</a>
+    </div>
+
+</body>
+</html>
